@@ -25,8 +25,8 @@ With **Graphics Acceleration** set to **GPU-accelerated renderer** and **Desktop
    sudo apt install -y blender gimp
    ```
 2. **Launch the apps:**
-   - **With the Basic Launcher (`setup-labwc.sh`):** Open **Desktop Mode**, click **Apps** in the bottom-left panel, search for **Blender** or **GNU Image Manipulation Program**, and click to launch.
-   - **From a terminal:** Switch to **Desktop Mode** (or open **Foot** / a terminal inside Desktop Mode) and run `blender` or `gimp` directly.
+   1. **From Terminal:** Run `blender` (or `gimp`) in the Terminal, then click the **Desktop Mode** icon on the Terminal toolbar to switch to GUI mode.
+   2. **With the Basic Launcher (`setup-labwc.sh`):** Open **Desktop Mode**, click **Apps** in the bottom-left panel, search for **Blender** or **GNU Image Manipulation Program**, and click to launch.
 
 > [!NOTE]
 > 3D apps like **Blender** benefit significantly from **GPU-accelerated renderer** and having **8 GB–12 GB+ VM memory** configured in **Terminal → Settings → Advanced**.
