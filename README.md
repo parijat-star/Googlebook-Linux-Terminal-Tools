@@ -6,7 +6,12 @@ Various tips, guides, and scripts I am using to make the most out of the **Googl
 > **Experimental / Advanced Users Only:** These are advanced user tools and experimental setups—recommended for **advanced users only**. **Backing up your data on the Linux side is strongly recommended** before making system changes, modifying compositor services, or running heavy GPU workloads.
 
 > [!TIP]
-> **Recommended VM Memory:** In the Android **Terminal** app settings, increase the Linux VM memory to **8 GB** (on 16 GB systems) or **12 GB+** (on 32 GB systems) if you plan to run games, local LLMs, or memory-heavy Linux applications.
+> **Recommended VM Memory:** In the Android **Terminal** app settings (**Settings → Advanced → Memory size**), increase the Linux VM memory to **8 GB** (on 16 GB systems) or **12 GB+** (on 32 GB systems) if you plan to run games, local LLMs, or memory-heavy Linux applications.
+
+> [!TIP]
+> **Enable Graphics Acceleration (One-Time Setup):** In the Android **Terminal** app, go to **Settings → Advanced → Graphics Acceleration** and select **GPU-accelerated renderer** (then restart Terminal if prompted):
+>
+> ![Enable GPU-accelerated renderer in Terminal Settings](assets/terminal-graphics-acceleration.png)
 
 ---
 
