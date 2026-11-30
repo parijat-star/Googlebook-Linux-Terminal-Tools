@@ -34,3 +34,21 @@ Various tips, guides, and scripts I am using to make the most out of the **Googl
 
 **Basic Launcher in Desktop Mode (`labwc` + `Waybar` + `Wofi`):**
 ![Basic Launcher for Linux Terminal Desktop Mode](assets/basic-launcher.png)
+
+---
+
+## Installing & Running GUI Apps (e.g., Blender, GIMP)
+
+With **Graphics Acceleration** set to **GPU-accelerated renderer** and **Desktop Mode** enabled, you can install and run standard Debian Linux GUI applications (including X11 and Wayland apps):
+
+1. **Install from `apt` in the Terminal:**
+   ```bash
+   sudo apt update
+   sudo apt install -y blender gimp
+   ```
+2. **Launch the apps:**
+   - **With the Basic Launcher (`setup-labwc.sh`):** Open **Desktop Mode**, click **Apps** in the bottom-left panel, search for **Blender** or **GNU Image Manipulation Program**, and click to launch.
+   - **From a terminal:** Switch to **Desktop Mode** (or open **Foot** / a terminal inside Desktop Mode) and run `blender` or `gimp` directly.
+
+> [!NOTE]
+> 3D apps like **Blender** benefit significantly from **GPU-accelerated renderer** and having **8 GB–12 GB+ VM memory** configured in **Terminal → Settings → Advanced**.
