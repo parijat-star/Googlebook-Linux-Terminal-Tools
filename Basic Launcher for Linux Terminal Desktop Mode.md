@@ -80,3 +80,36 @@ Once Desktop Mode opens, you'll see the **Waybar** panel along the bottom with t
 Clicking **Apps** opens the searchable launcher where you can launch installed GUI apps (such as Blender, GIMP, Vim, Foot, etc.):
 
 ![Basic Launcher for Linux Terminal Desktop Mode](assets/basic-launcher.png)
+
+---
+
+## How to Undo / Restore Stock Weston
+
+If you want to disable the Basic Launcher and prevent `labwc` from running when Terminal starts:
+
+### Option 1: Using `setup-labwc.sh` (Recommended)
+1. Open **Terminal** and run:
+   ```bash
+   cd ~
+   ./setup-labwc.sh --restore-weston
+   ```
+2. **Restart the Terminal app** so the session starts cleanly with the stock Weston setup.
+
+*(This stops the `labwc` override, removes `~/.config/systemd/user/weston.service`, `~/.config/systemd/user/weston.socket`, and `/etc/profile.d/zz-labwc-wayland.sh`, reloads `systemd --user`, and restores the stock Weston service.)*
+
+### Option 2: Manual Undo (if you deleted `setup-labwc.sh`)
+Run these commands in **Terminal**, then **restart the Terminal app**:
+```bash
+systemctl --user stop weston.service 2>/dev/null || true
+rm -f ~/.config/systemd/user/weston.service ~/.config/systemd/user/weston.socket
+sudo rm -f /etc/profile.d/zz-labwc-wayland.sh
+systemctl --user daemon-reload
+```
+
+### Optional: Full Cleanup (Remove Configs & Packages)
+To also remove the launcher's configuration files and free up disk space:
+```bash
+rm -rf ~/.config/labwc ~/.config/waybar ~/.config/wofi ~/.config/fuzzel ~/.config/foot ~/.config/mako
+sudo apt-get remove --purge -y labwc waybar wofi fuzzel foot mako-notifier swaybg wlr-randr wlrctl
+sudo apt-get autoremove -y
+```
